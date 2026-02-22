@@ -1,16 +1,12 @@
 
 
-- I graduated with a Master’s degree in Biomedical Sciences from Hubei University of Technology, China. My research interests include bioinformatics, biomedical data science, and the application of artificial intelligence in the life sciences. I have received PhD offers from the University of Macau and Macau University of Science and Technology.
+- I graduated with a Master’s degree in Biomedical Sciences from Hubei University of Technology, China. My research interests include bioinformatics, biomedical data science, and the application of artificial intelligence in the life sciences.
 
 
 #### Email
 - 1741000910@qq.com & YC57639@um.edu.mo
 
 #### Education
-- Feb. 21, 2025 – University of Macau
- Ph.D. (Offered), Biomedical Sciences
-- Jan. 20, 2025 – Macau University of Science and Technology
- Ph.D. (Offered), Biomedical Sciences
 - Sep. 2022 – Jun. 2025 – Hubei University of Technology
  Master’s Degree, Biology and Medicine
 - Sep. 2018 – Jun. 2022 – Wuhan University of Bioengineering
@@ -22,6 +18,7 @@
 - Part-time job: Biochemistry/Microbiology tutor ; SCI writing assistant and so on
 
 ####  Leadership & Campus Involvement
+
 - Lab Safety Officer (Master’s Program) : Biomedical Sciences Lab, Hubei University of Technology : Responsible for laboratory safety inspection, compliance monitoring, and emergency preparedness
 - Class Committee Member (Master’s Program) : Biomedical Sciences Class, Hubei University of Technology : Assisted in class management and coordinated student activities
 - Assistant Counselor (Sep 2020 – Sep 2021) : Medical Laboratory Technology II, Class of 2020, School of Life Science and Technology : Supported student affairs, academic planning, and daily communication
